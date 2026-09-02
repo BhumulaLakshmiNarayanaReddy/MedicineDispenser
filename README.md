@@ -75,15 +75,6 @@ System returns to normal state
 - 📡 Wi-Fi connectivity
 - 🔄 Automatic servo control
 
-## 📂 Files
-
-| File            | Description                              |
-| --------------- | ---------------------------------------- |
-| `code.cpp`      | ESP32 program for the medicine dispenser |
-| `Demo.mp4`      | Project working demonstration            |
-| `Hardware.png`  | Hardware setup                           |
-| `Prototype.jpg` | Project prototype                        |
-| `Team.jpg`      | Project team                             |
 
 ## 🎯 Purpose
 
