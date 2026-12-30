@@ -6,7 +6,7 @@ The system allows medicine timings and names to be configured through **Blynk Io
 
 ## 🎥 Demo
 
-[▶️ Watch the Project Demo](https://youtube.com/shorts/e25hfGl1-iM?si=4Uizltf59lrDZyLe)
+[▶️ Watch the Project Demo](https://www.youtube.com/watch?v=oiXxH6SFx9c)
 
 ## 📸 Project
 
